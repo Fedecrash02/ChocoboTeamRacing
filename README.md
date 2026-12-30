@@ -87,7 +87,7 @@ On Windows: `certutil -hashfile "CTR - Crash Team Racing (USA).bin" SHA256`
 With [xdelta3](https://kotcrab.github.io/xdelta-wasm/):
 
 ```
-xdelta3 -d -s "CTR - Crash Team Racing (USA).bin" "chocobo_to_ctr.xdelta" "chocobo_to_ctr.bin"
+xdelta3 -d -s "CTR - Crash Team Racing (USA).bin" "ChocoboTeamRacing.xdelta" "ChocoboTeamRacing.bin"
 ```
 
 Or with **Delta Patcher**: pick the clean `.bin` as *Original file* and the `.xdelta` as *XDelta patch*. Keep a backup, because it can overwrite the original.
@@ -100,10 +100,10 @@ a676ecdb31102ac8d92af253215efd0074191c322489de9fb1d60875f0c21cc3
 
 ### 3. Create the `.cue`
 
-Next to the new `.bin`, create a text file called `chocobo_to_ctr.cue` with this content:
+Next to the new `.bin`, create a text file called `ChocoboTeamRacing.cue` with this content:
 
 ```
-FILE "chocobo_to_ctr.bin" BINARY
+FILE "ChocoboTeamRacing.bin" BINARY
   TRACK 01 MODE2/2352
     INDEX 01 00:00:00
 ```
