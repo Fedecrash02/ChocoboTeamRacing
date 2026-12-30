@@ -25,8 +25,6 @@ Distributed as an `.xdelta` patch: you need your own clean copy of Crash Team Ra
 > This hack runs **only on DuckStation**, with the settings listed below. It needs 8 MB of RAM, so it does not boot on a real console or on a default emulator setup.
 
 - [Features](#features)
-- [Screenshots](#screenshots)
-- [Installation](#installation)
 - [Who did what](#who-did-what)
 - [Technical notes for modders](#technical-notes-for-modders)
 - [Custom code](#custom-code)
