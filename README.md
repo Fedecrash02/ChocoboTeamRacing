@@ -4,11 +4,11 @@
 
 # CHOCOBO TEAM RACING
 
-[![release](https://img.shields.io/github/v/release/UTENTE/REPO?color=orange)](https://github.com/UTENTE/REPO/releases/latest)
-[![downloads](https://img.shields.io/github/downloads/UTENTE/REPO/total?color=brightgreen)](https://github.com/UTENTE/REPO/releases)
-[![stars](https://img.shields.io/github/stars/UTENTE/REPO?style=flat&color=blue)](https://github.com/UTENTE/REPO/stargazers)
+[![release](https://img.shields.io/github/v/release/Fedecrash02/ChocoboTeamRacing?color=orange)](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/Fedecrash02/ChocoboTeamRacing/total?color=brightgreen)](https://github.com/Fedecrash02/ChocoboTeamRacing/releases)
+[![stars](https://img.shields.io/github/stars/Fedecrash02/ChocoboTeamRacing?style=flat&color=blue)](https://github.com/Fedecrash02/ChocoboTeamRacing/stargazers)
 ![emulator](https://img.shields.io/badge/emulator-DuckStation-brightgreen)
-[![last commit](https://img.shields.io/github/last-commit/UTENTE/REPO)](https://github.com/UTENTE/REPO/commits)
+[![last commit](https://img.shields.io/github/last-commit/Fedecrash02/ChocoboTeamRacing)](https://github.com/Fedecrash02/ChocoboTeamRacing/commits)
 
 **All ten Chocobo Racing tracks, inside Crash Team Racing.**
 
