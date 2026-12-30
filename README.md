@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" alt="Chocobo Team Racing" width="480">
+<img src="logo.png" alt="Chocobo Team Racing" width="240">
 
 # CHOCOBO TEAM RACING
 
