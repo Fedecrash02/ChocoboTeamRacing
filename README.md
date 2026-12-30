@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="(https://github.com/Fedecrash02/ChocoboTeamRacing/images/logo.png)" alt="Chocobo Team Racing" width="240">
+<img src="images/logo.jpg" width="240">
 
 # CHOCOBO TEAM RACING
 
