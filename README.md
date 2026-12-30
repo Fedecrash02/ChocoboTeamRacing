@@ -1,4 +1,23 @@
+<div align="center">
+
+<img src="logo.png" alt="Chocobo Team Racing" width="480">
+
 # CHOCOBO TEAM RACING
+
+[![release](https://img.shields.io/github/v/release/UTENTE/REPO?color=orange)](https://github.com/UTENTE/REPO/releases/latest)
+[![downloads](https://img.shields.io/github/downloads/UTENTE/REPO/total?color=brightgreen)](https://github.com/UTENTE/REPO/releases)
+[![stars](https://img.shields.io/github/stars/UTENTE/REPO?style=flat&color=blue)](https://github.com/UTENTE/REPO/stargazers)
+![emulator](https://img.shields.io/badge/emulator-DuckStation-brightgreen)
+[![last commit](https://img.shields.io/github/last-commit/UTENTE/REPO)](https://github.com/UTENTE/REPO/commits)
+
+**All ten Chocobo Racing tracks, inside Crash Team Racing.**
+
+[Download](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest) · [Installation](#installation) · [Features](#features) · [For modders](#technical-notes-for-modders) · [Report a bug](https://github.com/UTENTE/REPO/issues)
+
+</div>
+
+---
+
 
 **All ten tracks of *Chocobo Racing* (PS1, 1999), playable inside *Crash Team Racing* (PS1, NTSC-U).**
 
