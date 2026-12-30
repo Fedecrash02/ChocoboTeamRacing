@@ -10,16 +10,13 @@
 ![emulator](https://img.shields.io/badge/emulator-DuckStation-brightgreen)
 [![last commit](https://img.shields.io/github/last-commit/Fedecrash02/ChocoboTeamRacing)](https://github.com/Fedecrash02/ChocoboTeamRacing/commits)
 
-**All ten Chocobo Racing tracks, inside Crash Team Racing.**
+**All ten tracks of *Chocobo Racing* (PS1, 1999), playable inside *Crash Team Racing* (PS1, NTSC-U).**
 
 [Download](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest) · [Installation](#installation) · [Features](#features) · [For modders](#technical-notes-for-modders) · [Report a bug](https://github.com/UTENTE/REPO/issues)
 
 </div>
 
 ---
-
-
-**All ten tracks of *Chocobo Racing* (PS1, 1999), playable inside *Crash Team Racing* (PS1, NTSC-U).**
 
 A romhack by **Fedecrash02**, dedicated to the Italian community *La Cloaca di CTR*.
 Distributed as an `.xdelta` patch: you need your own clean copy of Crash Team Racing.
