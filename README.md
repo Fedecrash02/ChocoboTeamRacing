@@ -12,7 +12,7 @@
 
 **All ten tracks of *Chocobo Racing* (PS1, 1999), playable inside *Crash Team Racing* (PS1, NTSC-U).**
 
-[Download](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest) · [Installation](#installation) · [Screenshots](#screenshots) · [Features](#features) · [For modders](#technical-notes-for-modders) · [Report a bug](https://github.com/UTENTE/REPO/issues)
+[Download](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest) · [Installation](#installation) · [Screenshots](#screenshots) · [Features](#features) · [For modders](#technical-notes-for-modders) · [Report a bug](https://github.com/Fedecrash02/ChocoboTeamRacing/issues)
 
 </div>
 
@@ -110,7 +110,9 @@ On Windows: `certutil -hashfile "CTR - Crash Team Racing (USA).bin" SHA256`
 
 ### 2. Apply the patch
 
-With [xdelta3](https://kotcrab.github.io/xdelta-wasm/):
+In your browser, with [this online patcher](https://kotcrab.github.io/xdelta-wasm/): pick the clean `.bin` as the source file and `ChocoboTeamRacing.xdelta` as the patch, then save the result as `ChocoboTeamRacing.bin`.
+
+Or from the command line, with xdelta3:
 
 ```
 xdelta3 -d -s "CTR - Crash Team Racing (USA).bin" "ChocoboTeamRacing.xdelta" "ChocoboTeamRacing.bin"
@@ -121,7 +123,7 @@ Or with **Delta Patcher**: pick the clean `.bin` as *Original file* and the `.xd
 The result must have this SHA-256:
 
 ```
-a676ecdb31102ac8d92af253215efd0074191c322489de9fb1d60875f0c21cc3
+21c9faf78526e344d9af0905ba12387f809da70a93b4501d0096f891f1211d2e
 ```
 
 ### 3. Create the `.cue`
@@ -201,7 +203,7 @@ Every patch **asserts the original instruction before overwriting it**. If the b
 | Address | Contents |
 |---|---|
 | up to `0x80700000` | The game's own heap (`MEMPACK_Init` raised from 2 MB to 7 MB at `0x8003C638`) |
-| `0x80700000` | Payload, zone 1: per-frame code and hooks (64,848 bytes) |
+| `0x80700000` | Payload, zone 1: per-frame code and hooks (64,944 bytes) |
 | `0x80710584` | Current song, moved here from `0x80090584` (22 KB was too small) |
 | `0x80740000` | Nearby-quadblock lists, 2,048 entries per player |
 | `0x80750000` | Cloud and Squall: models, textures, icons (about 129 KB) |
@@ -419,7 +421,7 @@ These are limits or bugs in the original game that only show up when you push it
 
 **Romhack by Fedecrash02.** Programming and porting by Claude Opus 5.6 (Anthropic).
 
-Without the CTR community and its tools, this wouldn't have been possibile:
+Without the CTR community and its tools, this wouldn't have been possible:
 
 - [ctr-native](https://github.com/CTR-tools/ctr-native) and [CTR-ModSDK](https://github.com/CTR-tools/CTR-ModSDK): decompiled code and symbols. This hack would not exist without them.
 - [CTR-tools](https://github.com/CTR-tools): file formats and documentation.
