@@ -18,8 +18,18 @@
 
 ---
 
-A romhack by **Fedecrash02**, dedicated to the Italian community *La Cloaca di CTR*.
-Distributed as an `.xdelta` patch: you need your own clean copy of Crash Team Racing.
+A romhack by **Fedecrash02**, distributed as an `.xdelta` patch: you need your own clean copy of Crash Team Racing.
+
+---
+## Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/Menu.jpg" width="400"> | <img src="images/Arcade.jpg" width="400"> |
+| <img src="images/Completion.jpg" width="400"> | <img src="images/Unlockables.jpg" width="400"> |
+| <img src="images/RelicRace.jpg" width="400"> | <img src="images/DEVTimes.jpg" width="400"> |
+
+---
 
 > [!IMPORTANT]
 > This hack runs **only on DuckStation**, with the settings listed below. It needs 8 MB of RAM, so it does not boot on a real console or on a default emulator setup.
@@ -31,15 +41,6 @@ Distributed as an `.xdelta` patch: you need your own clean copy of Crash Team Ra
 - [Bugs worth knowing about](#bugs-worth-knowing-about)
 - [Known limits](#known-limits)
 - [Credits](#credits)
-
----
-## Screenshots
-
-| | |
-|:---:|:---:|
-| <img src="images/Menu.jpg" width="400"> | <img src="images/Arcade.jpg" width="400"> |
-| <img src="images/Completion.jpg" width="400"> | <img src="images/Unlockables.jpg" width="400"> |
-| <img src="images/RelicRace.jpg" width="400"> | <img src="images/DEVTimes.jpg" width="400"> |
 
 ---
 
