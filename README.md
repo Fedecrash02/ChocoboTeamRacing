@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/logo.jpg" width="240">
+<img src="images/logo.png" width="240">
 
 # CHOCOBO TEAM RACING
 
@@ -25,6 +25,7 @@ Distributed as an `.xdelta` patch: you need your own clean copy of Crash Team Ra
 > This hack runs **only on DuckStation**, with the settings listed below. It needs 8 MB of RAM, so it does not boot on a real console or on a default emulator setup.
 
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Installation](#installation)
 - [Who did what](#who-did-what)
 - [Technical notes for modders](#technical-notes-for-modders)
@@ -81,6 +82,16 @@ Chocobo and Squall use the maxed-out stats Penta has in the European and Japanes
 - Highest-detail kart models at normal race distances.
 - Chocobo Racing music on the tracks, in the menu and at the end of a race.
 - No boot logos: the game goes straight to the main menu.
+
+---
+## Screenshots
+
+<img src="images/Menu.jpg" width="400">
+<img src="images/Arcade.jpg" width="400">
+<img src="images/Completion.jpg" width="400">
+<img src="images/Unlockables.jpg" width="400">
+<img src="images/RelicRace.jpg" width="400">
+<img src="images/DEVTimes.jpg" width="400">
 
 ---
 
