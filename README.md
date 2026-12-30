@@ -86,12 +86,11 @@ Chocobo and Squall use the maxed-out stats Penta has in the European and Japanes
 ---
 ## Screenshots
 
-<img src="images/Menu.jpg" width="400">
-<img src="images/Arcade.jpg" width="400">
-<img src="images/Completion.jpg" width="400">
-<img src="images/Unlockables.jpg" width="400">
-<img src="images/RelicRace.jpg" width="400">
-<img src="images/DEVTimes.jpg" width="400">
+| | |
+|:---:|:---:|
+| <img src="images/Menu.jpg" width="400"> | <img src="images/Arcade.jpg" width="400"> |
+| <img src="images/Completion.jpg" width="400"> | <img src="images/Unlockables.jpg" width="400"> |
+| <img src="images/RelicRace.jpg" width="400"> | <img src="images/DEVTimes.jpg" width="400"> |
 
 ---
 
