@@ -84,7 +84,7 @@ On Windows: `certutil -hashfile "CTR - Crash Team Racing (USA).bin" SHA256`
 
 ### 2. Apply the patch
 
-With [xdelta3](https://github.com/jmacd/xdelta):
+With [xdelta3](https://kotcrab.github.io/xdelta-wasm/):
 
 ```
 xdelta3 -d -s "CTR - Crash Team Racing (USA).bin" "chocobo_to_ctr.xdelta" "chocobo_to_ctr.bin"
@@ -134,7 +134,7 @@ This project was made by one person working with an AI, and we would rather be u
 
 **Fedecrash02 (human)**: author and director.
 - Had the idea, and decided what the hack should be, mode by mode and screen by screen.
-- Fixed textures, and placed turbo pads, item crates, time crates and letters by hand in Blender.
+- Fixed textures, placed turbo pads, item crates, time crates and letters by hand in Blender.
 - Designed the shortcuts and drivable walls.
 - Supplied the source models for Cloud and Squall.
 - Set all the dev times.
@@ -391,17 +391,17 @@ These are limits or bugs in the original game that only show up when you push it
 
 ## Credits
 
-**Romhack by Fedecrash02.** Programming and porting by Claude (Anthropic).
+**Romhack by Fedecrash02.** Programming and porting by Claude Opus 5.6 (Anthropic).
 
-Standing on the shoulders of the CTR community:
+Without the CTR community and its tools, this wouldn't have been possibile:
 
 - [ctr-native](https://github.com/CTR-tools/ctr-native) and [CTR-ModSDK](https://github.com/CTR-tools/CTR-ModSDK): decompiled code and symbols. This hack would not exist without them.
 - [CTR-tools](https://github.com/CTR-tools): file formats and documentation.
 - [CrashTeamEditor](https://github.com/Blounard/CrashTeamEditor): structure of `.lev` files.
-- CTR Unlimited: reserves bar, 16:9 and U-Hard.
+- [CTR Unlimited](https://customteamracing.com/ctr-unlimited/): reserves bar, 16:9 and U-Hard.
 - [VGMTrans](https://github.com/vgmtrans/vgmtrans): AKAO format reference.
-- Shoutouts to Custom Team Racing, CTR4EVER, Project Saphi and CTR-Tools.
+- Also shoutout to [Custom Team Racing](https://customteamracing.com/), [CTR4EVER](https://ctr4ever.com/) and [Project Saphi](https://www.projectsaphi.com/)
 
 *Crash Team Racing* was created by Naughty Dog. *Chocobo Racing*, *Final Fantasy VII* and *Final Fantasy VIII* were created by Square. This is a free, unofficial fan project, not affiliated with or endorsed by any rights holder. No game disc is included, and you must own the original game. Please don't sell it.
 
-If you enjoyed this, support the people in the CTR community who spend countless hours making romhacks, custom characters and music from scratch.
+If you enjoyed this, support the actual human people in the CTR community who spend countless hours making romhacks, custom characters and music from scratch.
