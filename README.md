@@ -12,7 +12,7 @@
 
 **All ten tracks of *Chocobo Racing* (PS1, 1999), playable inside *Crash Team Racing* (PS1, NTSC-U).**
 
-[Download](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest) · [Installation](#installation) · [Features](#features) · [For modders](#technical-notes-for-modders) · [Report a bug](https://github.com/UTENTE/REPO/issues)
+[Download](https://github.com/Fedecrash02/ChocoboTeamRacing/releases/latest) · [Installation](#installation) · [Screenshots](#screenshots) · [Features](#features) · [For modders](#technical-notes-for-modders) · [Report a bug](https://github.com/UTENTE/REPO/issues)
 
 </div>
 
